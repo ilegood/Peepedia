@@ -28,6 +28,7 @@ function indexingPolicy(): Plugin {
 }
 
 export default defineConfig({
+  base: '/Peepedia/',
   plugins: [react(), tailwindcss(), indexingPolicy()],
   test: {
     environment: 'jsdom',
